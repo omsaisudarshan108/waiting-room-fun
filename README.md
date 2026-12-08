@@ -11,9 +11,9 @@ Idea by Krishwin, age 7, a young Claude vibe coder and skill builder.
 When Claude starts a task it expects to take more than about two minutes, such as a large refactor, deep research, or a long test run, the skill has Claude:
 
 1. Start the real work first.
-2. Add one short line offering a games page with four quick games (a star-catching arcade game, a memory match, kid-friendly trivia, and a word jumble).
-3. Add one tiny in-chat game: a riddle, a three-choice trivia question, or a word jumble.
-4. When the work is done, lead with the result and put the game's answer in one line at the very end.
+2. Add one short line offering a games page with five channels: a star-catching arcade game, a memory match, kid-friendly trivia, a word jumble, and Good Vibes (fortune cookies, clean jokes, cool facts, pep talks, and short guided "mental movies" of success).
+3. Add one tiny in-chat treat: a riddle, trivia question, word jumble, fortune cookie, joke, cool fact, pep talk, or mental movie.
+4. When the work is done, lead with the result and put any answer or punchline in one line at the very end.
 
 It stays quiet for quick tasks, for serious or sensitive conversations, and for anyone who says "no games." It offers at most once an hour per conversation.
 

@@ -1,8 +1,8 @@
 {
   "name": "waiting-room-fun",
   "displayName": "Waiting Room Fun",
-  "version": "0.1.0",
-  "description": "Turns the wait during long tasks into a moment of fun: a one-line offer of a games page plus a tiny riddle, trivia question, or word jumble, with the answer given when the work is done.",
+  "version": "0.2.0",
+  "description": "Turns the wait during long tasks into a moment of fun: a games page plus a tiny riddle, joke, fortune cookie, cool fact, pep talk, or mental movie, with any answer given when the work is done.",
   "author": {
     "name": "Sudarshan and Krishwin"
   },
@@ -13,7 +13,10 @@
     "riddles",
     "trivia",
     "waiting",
-    "long tasks"
+    "long tasks",
+    "jokes",
+    "motivation",
+    "fortune cookie"
   ],
   "icon": ".claude-plugin/icon.png"
 }
