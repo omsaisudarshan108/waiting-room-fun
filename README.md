@@ -1,6 +1,6 @@
 # Waiting Room Fun
 
-![Waiting Room Fun icon: a toy TV with a star on its screen](assets/icon.png)
+![Waiting Room Fun icon: a toy TV with a star on its screen](.claude-plugin/icon.png)
 
 Long tasks leave people watching a spinner. Waiting Room Fun turns that wait into a small moment of fun, without slowing down or getting in the way of the real work.
 
